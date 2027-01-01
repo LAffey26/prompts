@@ -1,0 +1,11 @@
+{
+  "apiVersion": 1,
+  "id": "icloud-sync",
+  "name": "iCloud Sync",
+  "version": "1.0.0",
+  "minAppVersion": "0.9.3",
+  "description": "Компактная кнопка в LearnHarness для ручной синхронизации чатов, графа знаний и настроек с iCloud Drive (выгрузка в облако и подтягивание из облака с автобэкапом).",
+  "icon": "cloud",
+  "main": "main.js",
+  "backend": "backend.cjs"
+}
